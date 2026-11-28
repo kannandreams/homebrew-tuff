@@ -2,25 +2,25 @@ class Tuff < Formula
   desc "Manage and govern agent capabilities"
   homepage "https://github.com/kannandreams/tuff"
   license "MIT"
-  version "0.20.0"
+  version "0.21.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kannandreams/tuff/releases/download/v0.20.0/tuff-aarch64-apple-darwin.tar.gz"
-      sha256 "3e1ca056d948a65a46131f94a4545c9bbd22b37c8e4f7b9498808fdb706fbf9f"
+      url "https://github.com/kannandreams/tuff/releases/download/v0.21.0/tuff-aarch64-apple-darwin.tar.gz"
+      sha256 "1981e7976e22110b9338affa99c668c4d340bf0835af2c172efe04e7cb250866"
     else
-      url "https://github.com/kannandreams/tuff/releases/download/v0.20.0/tuff-x86_64-apple-darwin.tar.gz"
-      sha256 "238ba116843ce68548fe5a8fcf277dd712e7d5da4fe129106385fdd948522d47"
+      url "https://github.com/kannandreams/tuff/releases/download/v0.21.0/tuff-x86_64-apple-darwin.tar.gz"
+      sha256 "57c77a40624f4e34cc273cad71a441ef50575780eed6eded3441a9a3312defee"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/kannandreams/tuff/releases/download/v0.20.0/tuff-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c90ee1f44adf04630138a4b3524cde844b4973c5bb821046cd17dca4a653b165"
+      url "https://github.com/kannandreams/tuff/releases/download/v0.21.0/tuff-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a74563eecda25a6733ae7784631dfb7907ff7209b88fc924fcebd106a28e297"
     else
-      url "https://github.com/kannandreams/tuff/releases/download/v0.20.0/tuff-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4c31ded22971db72a0adf4d64a61eb723f075a03b008ac5f38fc472d72df434"
+      url "https://github.com/kannandreams/tuff/releases/download/v0.21.0/tuff-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ff73302161a7339a36a00881f103070e20414ffecd1853f67bfe3abf4e3fd8ea"
     end
   end
 
